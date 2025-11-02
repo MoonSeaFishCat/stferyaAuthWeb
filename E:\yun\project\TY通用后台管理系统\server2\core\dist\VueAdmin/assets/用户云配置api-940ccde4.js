@@ -1,0 +1,1 @@
+import{s as t}from"./request-20282d86.js";import{取 as s}from"./index-bb46d41f.js";const e=s()+"/UserConfig/",o=s=>t({url:e+"GetList",method:"post",data:s}),a=s=>t({url:e+"Delete",method:"post",data:s}),r=s=>t({url:e+"New",method:"post",data:s}),d=s=>t({url:e+"SetUserConfig",method:"post",data:s});export{a as D,o as G,r as N,d as S};

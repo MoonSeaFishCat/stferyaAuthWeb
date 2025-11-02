@@ -237,7 +237,7 @@ import ViewOutRMBPayOrder from "./组件/支付充值订单退款.vue";
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
 import {Delete} from "@element-plus/icons-vue";
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 import ChartData from "@/view/财务管理/组件/支付充值订单图表抽屉.vue";
 import {ElMessage, ElMessageBox} from "element-plus";
 

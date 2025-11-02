@@ -151,7 +151,7 @@ import {is移动端, 时间_时间戳到时间, 置剪辑版文本, 表格写入
 import {useStore} from "vuex";
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 
 
 const on批量删除 = async (Type: number) => {

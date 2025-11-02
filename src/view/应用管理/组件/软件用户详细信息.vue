@@ -161,7 +161,7 @@ import {is移动端, 时间_取现行时间戳, 时间_时间戳到时间, 时�
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
 import {GetList, DeleteInfo, New} from "@/api/用户云配置api.js";
 import {Delete} from "@element-plus/icons-vue";
-import {Plus} from "@element-plus/icons";
+import {Plus} from "@element-plus/icons-vue";
 
 const Props = defineProps({
   id: {

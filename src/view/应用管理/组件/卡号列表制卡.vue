@@ -90,7 +90,7 @@ import {ElMessage, FormInstance} from "element-plus";
 import {is移动端, 时间_时间戳到时间, 时间_计算天时分秒提示, 置剪辑版文本} from "@/utils/utils";
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import {DocumentChecked} from "@element-plus/icons";
+import {DocumentChecked} from "@element-plus/icons-vue";
 
 const Props = defineProps({
   is对话框可见: {

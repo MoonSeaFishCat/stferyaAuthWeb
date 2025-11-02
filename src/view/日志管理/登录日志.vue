@@ -149,7 +149,7 @@ import {useStore} from "vuex";
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
 import {Delete} from "@element-plus/icons-vue";
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 import {ElMessage} from "element-plus";
 import {GetAppIdNameList} from "@/api/应用列表api";
 

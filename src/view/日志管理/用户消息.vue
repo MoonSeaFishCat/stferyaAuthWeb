@@ -187,7 +187,7 @@ import {useStore} from "vuex";
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
 import {Delete} from "@element-plus/icons-vue";
-import {More, MuteNotification, RefreshRight} from "@element-plus/icons";
+import {More, MuteNotification, RefreshRight} from "@element-plus/icons-vue";
 import {ElMessage} from "element-plus";
 import {GetUserMsgConfig, SaveUserMsgConfig} from "@/api/系统设置api";
 

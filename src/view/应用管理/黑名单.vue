@@ -144,7 +144,7 @@ import {GetList, Info, Create, Delete, Update,DeleteBatch} from "@/api/黑名单
 import {is移动端, 时间_时间戳到时间, 置剪辑版文本, 表格写入列宽数组, 表格读取列宽数组,} from "@/utils/utils";
 import {useStore} from "vuex";
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 import {ElMessage} from "element-plus";
 import {GetAppIdNameList} from "@/api/应用列表api";
 

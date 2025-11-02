@@ -193,7 +193,7 @@ import {useStore} from "vuex";
 
 // 引入中文包
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 import {ElMessage, ElMessageBox} from "element-plus";
 
 const 支付状态Map = {

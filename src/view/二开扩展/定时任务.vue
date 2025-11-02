@@ -141,7 +141,7 @@ import {GetList, Info, Create, DeleteInfo, Update, UpdateStatus, DeleteBatch, Te
 import {is移动端, 时间_时间戳到时间, 置剪辑版文本, 表格写入列宽数组, 表格读取列宽数组,} from "@/utils/utils";
 import {useStore} from "vuex";
 import zhCn from 'element-plus/es/locale/lang/zh-cn'
-import {More, RefreshRight} from "@element-plus/icons";
+import {More, RefreshRight} from "@element-plus/icons-vue";
 import CronTaskInfo from "./组件/定时任务详细信息.vue";
 
 const on单个编辑 = async (Id: number) => {
