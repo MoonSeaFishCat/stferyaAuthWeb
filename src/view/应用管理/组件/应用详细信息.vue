@@ -628,7 +628,7 @@ import {ElMessage, FormInstance} from "element-plus";
 import {is移动端, 时间_取现行时间戳, 时间_计算天时分秒提示, 置剪辑版文本} from "@/utils/utils";
 import {Rsa密匙对校验, Rsa生成密匙对} from "@/utils/Rsa工具";
 import uplode from "@/view/二开扩展/组件/云存储上传.vue";
-import {CirclePlus, Plus, Refresh} from "@element-plus/icons";
+import {CirclePlus, Plus, Refresh} from "@element-plus/icons-vue";
 import {Delete} from "@element-plus/icons-vue";
 
 const Props = defineProps({

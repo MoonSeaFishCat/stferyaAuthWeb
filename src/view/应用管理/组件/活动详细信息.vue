@@ -144,7 +144,7 @@ import zhCn from "element-plus/es/locale/lang/zh-cn";
 import {活动列表api} from "@/api/活动列表api";
 import {cpsInfoapi} from "@/api/cpsInfoapi";
 import {checkInInfoapi} from "@/api/checkInInfoapi";
-import {Plus} from "@element-plus/icons";
+import {Plus} from "@element-plus/icons-vue";
 import {GetKaClassList, GetKaClassListAll} from "@/api/卡类列表api";
 
 const Props = defineProps({
