@@ -1,5 +1,31 @@
 ## 飞鸟快验网络验证,一个基于go 高性能,易管理,快对接更自由  WebApi网络验证后台
 
+## 开发环境要求
+本项目使用 **pnpm** 作为包管理器。
+
+### 安装 pnpm
+```bash
+# 使用 npm 安装 pnpm（如果已安装 Node.js）
+npm install -g pnpm
+
+# 或使用其他方式安装，详见: https://pnpm.io/installation
+```
+
+### 项目设置
+```bash
+# 安装依赖
+pnpm install
+
+# 开发环境运行
+pnpm run dev
+
+# 生产环境构建
+pnpm run build
+
+# 预览构建结果
+pnpm run preview
+```
+
 ## 特点目标
 免费开源,功能多,性能强,二开自由(云变量,云函数,用户apiHook,用户云配置,等等)
 

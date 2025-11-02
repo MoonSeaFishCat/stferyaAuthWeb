@@ -14,6 +14,12 @@ importers:
       '@codemirror/theme-one-dark':
         specifier: ^6.1.2
         version: https://registry.npmmirror.com/@codemirror/theme-one-dark/-/theme-one-dark-6.1.2.tgz
+      '@element-plus/icons':
+        specifier: ^0.0.11
+        version: 0.0.11
+      '@element-plus/icons-vue':
+        specifier: ^2.1.0
+        version: 2.1.0(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
       axios:
         specifier: ^1.3.4
         version: https://registry.npmmirror.com/axios/-/axios-1.6.1.tgz
@@ -27,8 +33,8 @@ importers:
         specifier: ^5.4.2
         version: https://registry.npmmirror.com/echarts/-/echarts-5.4.3.tgz
       element-plus:
-        specifier: ^2.3.1
-        version: https://registry.npmmirror.com/element-plus/-/element-plus-2.4.2.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
+        specifier: ^2.9.7
+        version: 2.11.7(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
       i:
         specifier: ^0.3.7
         version: https://registry.npmmirror.com/i/-/i-0.3.7.tgz
@@ -44,12 +50,12 @@ importers:
       mitt:
         specifier: ^3.0.0
         version: https://registry.npmmirror.com/mitt/-/mitt-3.0.1.tgz
-      npm:
-        specifier: ^9.6.5
-        version: https://registry.npmmirror.com/npm/-/npm-9.9.1.tgz
       nprogress:
         specifier: ^0.2.0
         version: https://registry.npmmirror.com/nprogress/-/nprogress-0.2.0.tgz
+      qiniu-js:
+        specifier: ^4.0.0-beta.6
+        version: 4.0.0-beta.6
       qrcode.vue:
         specifier: ^3.4.0
         version: 3.4.1(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
@@ -71,6 +77,9 @@ importers:
       vuex:
         specifier: ^4.1.0
         version: https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
+      vuex-persistedstate:
+        specifier: ^4.1.0
+        version: 4.1.0(vuex@https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)))
     devDependencies:
       '@types/js-beautify':
         specifier: ^1.13.3
@@ -190,16 +199,25 @@ packages:
     resolution: {integrity: sha512-6zLj4YIoIpfTGKrDMTbeZRpa8ih4EymMCKmddEDcJWrCdp/N1D46B38YEz4creTb4T177AVS9EyXkLeC/HL2jA==}
     version: 6.22.0
 
-  '@ctrl/tinycolor@https://registry.npmmirror.com/@ctrl/tinycolor/-/tinycolor-3.6.1.tgz':
+  '@ctrl/tinycolor@3.6.1':
     resolution: {integrity: sha512-SITSV6aIXsuVNV3f3O0f2n/cgyEDWoSqtZMYiAmcsYHydcKrOz3gUxB/iXd/Qf08+IZX4KpgNbvUdMBmWz+kcA==}
-    version: 3.6.1
     engines: {node: '>=10'}
 
-  '@element-plus/icons-vue@https://registry.npmmirror.com/@element-plus/icons-vue/-/icons-vue-2.1.0.tgz':
+  '@element-plus/icons-vue@2.1.0':
     resolution: {integrity: sha512-PSBn3elNoanENc1vnCfh+3WA9fimRC7n+fWkf3rE5jvv+aBohNHABC/KAR5KWPecxWxDTVT1ERpRbOMRcOV/vA==}
     version: 2.1.0
     peerDependencies:
       vue: ^3.2.0
+
+  '@element-plus/icons-vue@2.3.2':
+    resolution: {integrity: sha512-OzIuTaIfC8QXEPmJvB4Y4kw34rSXdCJzxcD1kFStBvr8bK6X1zQAYDo0CNMjojnfTqRQCJ0I7prlErcoRiET2A==}
+    version: 2.3.2
+    peerDependencies:
+      vue: ^3.2.0
+
+  '@element-plus/icons@0.0.11':
+    resolution: {integrity: sha512-iKQXSxXu131Ai+I9Ymtcof9WId7kaXvB1+WRfAfpQCW7UiAMYgdNDqb/u0hgTo2Yq3MwC4MWJnNuTBEpG8r7+A==}
+    deprecated: Please use @element-plus/icons-vue instead.
 
   '@esbuild/android-arm64@0.18.20':
     resolution: {integrity: sha512-Nz4rJcchGDtENV0eMKUNa6L12zz2zBDXuhj/Vjh18zGqB44Bi7MBMSXjgunJgjRhCmKOjnPuZp4Mb6OKqtMHLQ==}
@@ -333,17 +351,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@floating-ui/core@https://registry.npmmirror.com/@floating-ui/core/-/core-1.5.0.tgz':
+  '@floating-ui/core@1.5.0':
     resolution: {integrity: sha512-kK1h4m36DQ0UHGj5Ah4db7R0rHemTqqO0QLvUqi1/mUUp3LuAWbWxdxSIf/XsnH9VS6rRVPLJCncjRzUvyCLXg==}
-    version: 1.5.0
 
-  '@floating-ui/dom@https://registry.npmmirror.com/@floating-ui/dom/-/dom-1.5.3.tgz':
+  '@floating-ui/dom@1.5.3':
     resolution: {integrity: sha512-ClAbQnEqJAKCJOEbbLo5IUlZHkNszqhuxS4fHAVxRPXPya6Ysf2G8KypnYcOTpx6I8xcgF9bbHb6g/2KpbV8qA==}
-    version: 1.5.3
 
-  '@floating-ui/utils@https://registry.npmmirror.com/@floating-ui/utils/-/utils-0.1.6.tgz':
+  '@floating-ui/utils@0.1.6':
     resolution: {integrity: sha512-OfX7E2oUDYxtBvsuS4e/jSn4Q9Qb6DzgeYtsAdkPZ47znpoNsMgZw0+tVijiv3uGNR6dgNlty6r9rzIzHjtd/A==}
-    version: 0.1.6
 
   '@isaacs/cliui@https://registry.npmmirror.com/@isaacs/cliui/-/cliui-8.0.2.tgz':
     resolution: {integrity: sha512-O8jcjabXaleOG9DQ0+ARXWZBTfnP4WNAqzuiJK7ll44AmxGKv/J2M4TPjxjY3znBCfvBXFzucm1twdyFybFqEA==}
@@ -460,13 +475,11 @@ packages:
   '@types/json-schema@7.0.15':
     resolution: {integrity: sha512-5+fP8P8MFNC+AyZCDxrB2pkZFPGzqQWUzpSeuuVLvm8VMcorNYavBqoFcxK8bQz4Qsbn4oUEEem4wDLfcysGHA==}
 
-  '@types/lodash-es@https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz':
-    resolution: {integrity: sha512-eCw8FYAWHt2DDl77s+AMLLzPn310LKohruumpucZI4oOFJkIgnlaJcy23OKMJxx4r9PeTF13Gv6w+jqjWQaYUg==}
-    version: 4.17.11
+  '@types/lodash-es@4.17.12':
+    resolution: {integrity: sha512-0NgftHUcV4v34VhXm8QBSftKVXtbkBG3ViCjs6+eJ5a6y6Mi/jiFGPc1sC7QK+9BFhWrURE3EOggmWaSxL9OzQ==}
 
-  '@types/lodash@https://registry.npmmirror.com/@types/lodash/-/lodash-4.14.201.tgz':
-    resolution: {integrity: sha512-y9euML0cim1JrykNxADLfaG0FgD1g/yTHwUs/Jg9ZIU7WKj2/4IW9Lbb1WZbvck78W/lfGXFfe+u2EGfIJXdLQ==}
-    version: 4.14.201
+  '@types/lodash@4.17.20':
+    resolution: {integrity: sha512-H3MHACvFUEiujabxhaI/ImO6gUrd8oOurg7LQtS7mbwIXA/cUqWrvBsaeJ23aZEPk1TAYkurjfMbSELfoCXlGA==}
 
   '@types/node@18.18.9':
     resolution: {integrity: sha512-0f5klcuImLnG4Qreu9hPj/rEfFq6YRc5n2mAjSsH+ec/mJL+3voBH0+8T7o8RpFjH7ovc+TRsL/c7OYIQsPTfQ==}
@@ -477,10 +490,6 @@ packages:
 
   '@types/web-bluetooth@0.0.16':
     resolution: {integrity: sha512-oh8q2Zc32S6gd/j50GowEjKLoOVOwHP/bWVjKJInBwQqdOYMdPrf1oVlelTlyfFK3CKxL1uahMDAr+vy8T7yMQ==}
-
-  '@types/web-bluetooth@https://registry.npmmirror.com/@types/web-bluetooth/-/web-bluetooth-0.0.16.tgz':
-    resolution: {integrity: sha512-oh8q2Zc32S6gd/j50GowEjKLoOVOwHP/bWVjKJInBwQqdOYMdPrf1oVlelTlyfFK3CKxL1uahMDAr+vy8T7yMQ==}
-    version: 0.0.16
 
   '@vitejs/plugin-vue@https://registry.npmmirror.com/@vitejs/plugin-vue/-/plugin-vue-4.4.1.tgz':
     resolution: {integrity: sha512-HCQG8VDFDM7YDAdcj5QI5DvUi+r6xvo9LgvYdk7LSkUNwdpempdB5horkMSZsbdey9Ywsf5aaU8kEPw9M5kREA==}
@@ -552,22 +561,10 @@ packages:
     resolution: {integrity: sha512-pujnclbeHWxxPRqXWmdkKV5OX4Wk4YeK7wusHqRwU0Q7EFusHoqNA/aPhB6KCh9hEqJkLAJo7bb0Lh9b+OIVzw==}
     version: 9.13.0
 
-  '@vueuse/core@https://registry.npmmirror.com/@vueuse/core/-/core-9.13.0.tgz':
-    resolution: {integrity: sha512-pujnclbeHWxxPRqXWmdkKV5OX4Wk4YeK7wusHqRwU0Q7EFusHoqNA/aPhB6KCh9hEqJkLAJo7bb0Lh9b+OIVzw==}
-    version: 9.13.0
-
   '@vueuse/metadata@9.13.0':
     resolution: {integrity: sha512-gdU7TKNAUVlXXLbaF+ZCfte8BjRJQWPCa2J55+7/h+yDtzw3vOoGQDRXzI6pyKyo6bXFT5/QoPE4hAknExjRLQ==}
 
-  '@vueuse/metadata@https://registry.npmmirror.com/@vueuse/metadata/-/metadata-9.13.0.tgz':
-    resolution: {integrity: sha512-gdU7TKNAUVlXXLbaF+ZCfte8BjRJQWPCa2J55+7/h+yDtzw3vOoGQDRXzI6pyKyo6bXFT5/QoPE4hAknExjRLQ==}
-    version: 9.13.0
-
   '@vueuse/shared@9.13.0':
-    resolution: {integrity: sha512-UrnhU+Cnufu4S6JLCPZnkWh0WwZGUp72ktOF2DFptMlOs3TOdVv8xJN53zhHGARmVOsz5KqOls09+J1NR6sBKw==}
-    version: 9.13.0
-
-  '@vueuse/shared@https://registry.npmmirror.com/@vueuse/shared/-/shared-9.13.0.tgz':
     resolution: {integrity: sha512-UrnhU+Cnufu4S6JLCPZnkWh0WwZGUp72ktOF2DFptMlOs3TOdVv8xJN53zhHGARmVOsz5KqOls09+J1NR6sBKw==}
     version: 9.13.0
 
@@ -629,6 +626,7 @@ packages:
 
   acorn-import-assertions@1.9.0:
     resolution: {integrity: sha512-cmMwop9x+8KFhxvKrKfPYmN6/pKTYYHBqLa0DfvVZcKMJWNyWLnaqND7dx/qn66R7ewM1UX5XMaDVP5wlVTaVA==}
+    deprecated: package has been renamed to acorn-import-attributes
     peerDependencies:
       acorn: ^8
 
@@ -674,9 +672,8 @@ packages:
     version: 3.1.3
     engines: {node: '>= 8'}
 
-  async-validator@https://registry.npmmirror.com/async-validator/-/async-validator-4.2.5.tgz:
+  async-validator@4.2.5:
     resolution: {integrity: sha512-7HhHjtERjqlNbZtqNqy2rckN/SpOOlmDliet+lP7k+eKZEjPk3DgyeU9lIXLdeLz0uBbbVp+9Qdow9wJWgwwfg==}
-    version: 4.2.5
 
   asynckit@https://registry.npmmirror.com/asynckit/-/asynckit-0.4.0.tgz:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
@@ -783,9 +780,8 @@ packages:
   csstype@3.1.2:
     resolution: {integrity: sha512-I7K1Uu0MBPzaFKg4nI5Q7Vs2t+3gWWW648spaF+Rg7pI9ds18Ugn+lvg4SHczUdKlHI5LWBXyqfS8+DufyBsgQ==}
 
-  dayjs@https://registry.npmmirror.com/dayjs/-/dayjs-1.11.10.tgz:
-    resolution: {integrity: sha512-vjAczensTgRcqDERK0SR2XMwsF/tSvnvlv6VcF2GIhg6Sx4yOIt/irsr1RDJsKiIyBzJDpCoXiWWq28MqH2cnQ==}
-    version: 1.11.10
+  dayjs@1.11.19:
+    resolution: {integrity: sha512-t5EcLVS6QPBNqM2z8fakk/NKel+Xzshgt8FFKAn+qwlD1pzZWxh0nVCrvFK7ZDb6XucZeF9z8C7CBWTRIVApAw==}
 
   de-indent@https://registry.npmmirror.com/de-indent/-/de-indent-1.0.2.tgz:
     resolution: {integrity: sha512-e/1zu3xH5MQryN2zdVaF0OrdNLUbvWxzMbi+iNA6Bky7l1RoP8a2fIbRocyHclXt/arDrrR6lL3TqFD9pMQTsg==}
@@ -800,6 +796,10 @@ packages:
     peerDependenciesMeta:
       supports-color:
         optional: true
+
+  deepmerge@4.3.1:
+    resolution: {integrity: sha512-3sUqbMEc77XqpdNO7FRyRog+eW3ph+GYCbj+rK+uYyRMuwsVy0rMiVtPn+QJlKFvWP/1PYpapqYn0Me2knFn+A==}
+    engines: {node: '>=0.10.0'}
 
   delayed-stream@https://registry.npmmirror.com/delayed-stream/-/delayed-stream-1.0.0.tgz:
     resolution: {integrity: sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==}
@@ -827,9 +827,9 @@ packages:
   electron-to-chromium@1.4.581:
     resolution: {integrity: sha512-6uhqWBIapTJUxgPTCHH9sqdbxIMPt7oXl0VcAL1kOtlU6aECdcMncCrX5Z7sHQ/invtrC9jUQUef7+HhO8vVFw==}
 
-  element-plus@https://registry.npmmirror.com/element-plus/-/element-plus-2.4.2.tgz:
-    resolution: {integrity: sha512-E/HwXX7JF1LPvQSjs0fZ8WblIoc0quoXsRXQZiL7QDq7xJdNGSUaXtdk7xiEv7axPmLfEFtxE5du9fFspDrmJw==}
-    version: 2.4.2
+  element-plus@2.11.7:
+    resolution: {integrity: sha512-Bh47wuzsqaNBNDkbtlOlZER1cGcOB8GsXp/+C9b95MOrk0wvoHUV4NKKK7xMkfYNFYdYysQ752oMhnExgAL6+g==}
+    version: 2.11.7
     peerDependencies:
       vue: ^3.2.0
 
@@ -856,10 +856,6 @@ packages:
   escalade@3.1.1:
     resolution: {integrity: sha512-k0er2gUkLf8O0zKJiAhmkTnJlTvINGv7ygDNPbeIsX/TJjGJZHuh9B2UxbsaEkmlEo9MfhrSzmhIlhRlI2GXnw==}
     engines: {node: '>=6'}
-
-  escape-html@https://registry.npmmirror.com/escape-html/-/escape-html-1.0.3.tgz:
-    resolution: {integrity: sha512-NiSupZ4OeuGwr68lGIeym/ksIZMJodUGOSCZ/FSnTxcrekbvqrgdUxlJOMpijaKZVjAJrWrGs/6Jy8OMuyj9ow==}
-    version: 1.0.3
 
   escape-string-regexp@https://registry.npmmirror.com/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz:
     resolution: {integrity: sha512-/veY75JbMK4j1yjvuUxuVsiS/hr/4iHs9FTT6cgTexxdE0Ly/glccBAkloH/DofkjRbZU3bnoj38mOmhkZ0lHw==}
@@ -1072,21 +1068,18 @@ packages:
     version: 0.5.0
     engines: {node: '>=14'}
 
-  lodash-es@https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz:
+  lodash-es@4.17.21:
     resolution: {integrity: sha512-mKnC+QJ9pWVzv+C4/U3rRsHapFfHvQFoFB92e52xeyGMcX6/OlIl78je1u8vePzYZSkkogMPJ2yjxxsb89cxyw==}
-    version: 4.17.21
 
-  lodash-unified@https://registry.npmmirror.com/lodash-unified/-/lodash-unified-1.0.3.tgz:
+  lodash-unified@1.0.3:
     resolution: {integrity: sha512-WK9qSozxXOD7ZJQlpSqOT+om2ZfcT4yO+03FuzAHD0wF6S0l0090LRPDx3vhTTLZ8cFKpBn+IOcVXK6qOcIlfQ==}
-    version: 1.0.3
     peerDependencies:
       '@types/lodash-es': '*'
       lodash: '*'
       lodash-es: '*'
 
-  lodash@https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz:
+  lodash@4.17.21:
     resolution: {integrity: sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==}
-    version: 4.17.21
 
   lru-cache@https://registry.npmmirror.com/lru-cache/-/lru-cache-10.0.2.tgz:
     resolution: {integrity: sha512-Yj9mA8fPiVgOUpByoTZO5pNrcl5Yk37FcSHsUINpAsaBIEZIuqcCclDZJCVxqQShDsmYX8QG63svJiTbOATZwg==}
@@ -1114,9 +1107,8 @@ packages:
     version: 0.30.5
     engines: {node: '>=12'}
 
-  memoize-one@https://registry.npmmirror.com/memoize-one/-/memoize-one-6.0.0.tgz:
+  memoize-one@6.0.0:
     resolution: {integrity: sha512-rkpe71W0N0c0Xz6QD0eJETuWAJGnJ9afsl1srmwPrI+yBCkge5EycXXbYRyvL29zZVUWQCY7InPRCv3GDXuZNw==}
-    version: 6.0.0
 
   merge-stream@2.0.0:
     resolution: {integrity: sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w==}
@@ -1217,86 +1209,8 @@ packages:
     version: 3.0.0
     engines: {node: '>=0.10.0'}
 
-  normalize-wheel-es@https://registry.npmmirror.com/normalize-wheel-es/-/normalize-wheel-es-1.2.0.tgz:
+  normalize-wheel-es@1.2.0:
     resolution: {integrity: sha512-Wj7+EJQ8mSuXr2iWfnujrimU35R2W4FAErEyTmJoJ7ucwTn2hOUSsRehMb5RSYkxXGTM7Y9QpvPmp++w5ftoJw==}
-    version: 1.2.0
-
-  npm@https://registry.npmmirror.com/npm/-/npm-9.9.1.tgz:
-    resolution: {integrity: sha512-D3YZ1ZTxPGDHLLiFU9q3sVrPfYnn6BaJ1hogm3vdWi8oOmHGtTlPUPXAM0iG22UT0JRkBnMDOh6oUhpbEYgg2A==}
-    version: 9.9.1
-    engines: {node: ^14.17.0 || ^16.13.0 || >=18.0.0}
-    hasBin: true
-    bundledDependencies:
-      - '@isaacs/string-locale-compare'
-      - '@npmcli/arborist'
-      - '@npmcli/config'
-      - '@npmcli/fs'
-      - '@npmcli/map-workspaces'
-      - '@npmcli/package-json'
-      - '@npmcli/promise-spawn'
-      - '@npmcli/run-script'
-      - abbrev
-      - archy
-      - cacache
-      - chalk
-      - ci-info
-      - cli-columns
-      - cli-table3
-      - columnify
-      - fastest-levenshtein
-      - fs-minipass
-      - glob
-      - graceful-fs
-      - hosted-git-info
-      - ini
-      - init-package-json
-      - is-cidr
-      - json-parse-even-better-errors
-      - libnpmaccess
-      - libnpmdiff
-      - libnpmexec
-      - libnpmfund
-      - libnpmhook
-      - libnpmorg
-      - libnpmpack
-      - libnpmpublish
-      - libnpmsearch
-      - libnpmteam
-      - libnpmversion
-      - make-fetch-happen
-      - minimatch
-      - minipass
-      - minipass-pipeline
-      - ms
-      - node-gyp
-      - nopt
-      - normalize-package-data
-      - npm-audit-report
-      - npm-install-checks
-      - npm-package-arg
-      - npm-pick-manifest
-      - npm-profile
-      - npm-registry-fetch
-      - npm-user-validate
-      - npmlog
-      - p-map
-      - pacote
-      - parse-conflict-json
-      - proc-log
-      - qrcode-terminal
-      - read
-      - semver
-      - sigstore
-      - spdx-expression-parse
-      - ssri
-      - supports-color
-      - tar
-      - text-table
-      - tiny-relative-date
-      - treeverse
-      - validate-npm-package-name
-      - which
-      - write-file-atomic
 
   nprogress@https://registry.npmmirror.com/nprogress/-/nprogress-0.2.0.tgz:
     resolution: {integrity: sha512-I19aIingLgR1fmhftnbWWO3dXc0hSxqHQHQb3H8m+K3TnEn/iSeTZZOyvKXWqQESMwuUVnatlCnZdLBZZt2VSA==}
@@ -1364,6 +1278,9 @@ packages:
   punycode@2.3.1:
     resolution: {integrity: sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==}
     engines: {node: '>=6'}
+
+  qiniu-js@4.0.0-beta.6:
+    resolution: {integrity: sha512-XNNlgwiEq7wERK+Xew9L+Q7ql0PHV8F4LbW99BWnRSP94IlAP0GQxKiIhgrG7qhDNyjKJop3mYdlWOqbtPxKew==}
 
   qrcode.vue@3.4.1:
     resolution: {integrity: sha512-wq/zHsifH4FJ1GXQi8/wNxD1KfQkckIpjK1KPTc/qwYU5/Bkd4me0w4xZSg6EXk6xLBkVDE0zxVagewv5EMAVA==}
@@ -1472,6 +1389,10 @@ packages:
     resolution: {integrity: sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A==}
     version: 3.0.0
     engines: {node: '>=8'}
+
+  shvl@2.0.3:
+    resolution: {integrity: sha512-V7C6S9Hlol6SzOJPnQ7qzOVEWUQImt3BNmmzh40wObhla3XOYMe4gGiYzLrJd5TFa+cI2f9LKIRJTTKZSTbWgw==}
+    deprecated: older versions vulnerable to prototype pollution
 
   signal-exit@https://registry.npmmirror.com/signal-exit/-/signal-exit-4.1.0.tgz:
     resolution: {integrity: sha512-bzyZ1e88w9O1iNJbKnOlvYTrWPDl46O1bG0D3XInv+9tkPrxrN8jUUTiFlDkkmKWgn1M6CfIA13SuGqOa9Korw==}
@@ -1690,18 +1611,6 @@ packages:
       '@vue/composition-api':
         optional: true
 
-  vue-demi@https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.6.tgz:
-    resolution: {integrity: sha512-8QA7wrYSHKaYgUxDA5ZC24w+eHm3sYCbp0EzcDwKqN3p6HqtTCGR/GVsPyZW92unff4UlcSh++lmqDWN3ZIq4w==}
-    version: 0.14.6
-    engines: {node: '>=12'}
-    hasBin: true
-    peerDependencies:
-      '@vue/composition-api': ^1.0.0-rc.1
-      vue: ^3.0.0-0 || ^2.6.0
-    peerDependenciesMeta:
-      '@vue/composition-api':
-        optional: true
-
   vue-router@https://registry.npmmirror.com/vue-router/-/vue-router-4.2.5.tgz:
     resolution: {integrity: sha512-DIUpKcyg4+PTQKfFPX88UWhlagBEBEfJ5A8XDXRJLUnZOvcpMF8o/dnL90vpVkGaPbjvXazV/rC1qBKrZlFugw==}
     version: 4.2.5
@@ -1733,6 +1642,13 @@ packages:
     peerDependenciesMeta:
       typescript:
         optional: true
+
+  vuex-persistedstate@4.1.0:
+    resolution: {integrity: sha512-3SkEj4NqwM69ikJdFVw6gObeB0NHyspRYMYkR/EbhR0hbvAKyR5gksVhtAfY1UYuWUOCCA0QNGwv9pOwdj+XUQ==}
+    version: 4.1.0
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+    peerDependencies:
+      vuex: ^3.0 || ^4.0.0-rc
 
   vuex@https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz:
     resolution: {integrity: sha512-hmV6UerDrPcgbSy9ORAtNXDr9M4wlNP4pEFKye4ujJF8oqgFFuxDCdOLS3eNoRTtq5O3hoBDh9Doj1bQMYHRbQ==}
@@ -1815,11 +1731,11 @@ snapshots:
       '@babel/helper-validator-identifier': 7.22.20
       to-fast-properties: 2.0.0
 
-  '@codemirror/autocomplete@6.11.0(@codemirror/language@6.9.2)(@codemirror/state@6.3.1)(@codemirror/view@6.22.0)(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz)':
+  '@codemirror/autocomplete@6.11.0(@codemirror/language@https://registry.npmmirror.com/@codemirror/language/-/language-6.9.2.tgz)(@codemirror/state@https://registry.npmmirror.com/@codemirror/state/-/state-6.3.1.tgz)(@codemirror/view@https://registry.npmmirror.com/@codemirror/view/-/view-6.22.0.tgz)(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz)':
     dependencies:
-      '@codemirror/language': 6.9.2
-      '@codemirror/state': 6.3.1
-      '@codemirror/view': 6.22.0
+      '@codemirror/language': https://registry.npmmirror.com/@codemirror/language/-/language-6.9.2.tgz
+      '@codemirror/state': https://registry.npmmirror.com/@codemirror/state/-/state-6.3.1.tgz
+      '@codemirror/view': https://registry.npmmirror.com/@codemirror/view/-/view-6.22.0.tgz
       '@lezer/common': https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz
 
   '@codemirror/autocomplete@https://registry.npmmirror.com/@codemirror/autocomplete/-/autocomplete-6.11.0.tgz(@codemirror/language@https://registry.npmmirror.com/@codemirror/language/-/language-6.9.2.tgz)(@codemirror/state@https://registry.npmmirror.com/@codemirror/state/-/state-6.3.1.tgz)(@codemirror/view@https://registry.npmmirror.com/@codemirror/view/-/view-6.22.0.tgz)(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz)':
@@ -1912,11 +1828,17 @@ snapshots:
       style-mod: https://registry.npmmirror.com/style-mod/-/style-mod-4.1.0.tgz
       w3c-keyname: https://registry.npmmirror.com/w3c-keyname/-/w3c-keyname-2.2.8.tgz
 
-  '@ctrl/tinycolor@https://registry.npmmirror.com/@ctrl/tinycolor/-/tinycolor-3.6.1.tgz': {}
+  '@ctrl/tinycolor@3.6.1': {}
 
-  '@element-plus/icons-vue@https://registry.npmmirror.com/@element-plus/icons-vue/-/icons-vue-2.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
+  '@element-plus/icons-vue@2.1.0(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
     dependencies:
       vue: 3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)
+
+  '@element-plus/icons-vue@2.3.2(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
+    dependencies:
+      vue: 3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)
+
+  '@element-plus/icons@0.0.11': {}
 
   '@esbuild/android-arm64@0.18.20':
     optional: true
@@ -1984,16 +1906,16 @@ snapshots:
   '@esbuild/win32-x64@0.18.20':
     optional: true
 
-  '@floating-ui/core@https://registry.npmmirror.com/@floating-ui/core/-/core-1.5.0.tgz':
+  '@floating-ui/core@1.5.0':
     dependencies:
-      '@floating-ui/utils': https://registry.npmmirror.com/@floating-ui/utils/-/utils-0.1.6.tgz
+      '@floating-ui/utils': 0.1.6
 
-  '@floating-ui/dom@https://registry.npmmirror.com/@floating-ui/dom/-/dom-1.5.3.tgz':
+  '@floating-ui/dom@1.5.3':
     dependencies:
-      '@floating-ui/core': https://registry.npmmirror.com/@floating-ui/core/-/core-1.5.0.tgz
-      '@floating-ui/utils': https://registry.npmmirror.com/@floating-ui/utils/-/utils-0.1.6.tgz
+      '@floating-ui/core': 1.5.0
+      '@floating-ui/utils': 0.1.6
 
-  '@floating-ui/utils@https://registry.npmmirror.com/@floating-ui/utils/-/utils-0.1.6.tgz': {}
+  '@floating-ui/utils@0.1.6': {}
 
   '@isaacs/cliui@https://registry.npmmirror.com/@isaacs/cliui/-/cliui-8.0.2.tgz':
     dependencies:
@@ -2103,11 +2025,11 @@ snapshots:
 
   '@types/json-schema@7.0.15': {}
 
-  '@types/lodash-es@https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz':
+  '@types/lodash-es@4.17.12':
     dependencies:
-      '@types/lodash': https://registry.npmmirror.com/@types/lodash/-/lodash-4.14.201.tgz
+      '@types/lodash': 4.17.20
 
-  '@types/lodash@https://registry.npmmirror.com/@types/lodash/-/lodash-4.14.201.tgz': {}
+  '@types/lodash@4.17.20': {}
 
   '@types/node@18.18.9':
     dependencies:
@@ -2117,10 +2039,7 @@ snapshots:
     dependencies:
       undici-types: https://registry.npmmirror.com/undici-types/-/undici-types-5.26.5.tgz
 
-  '@types/web-bluetooth@0.0.16':
-    optional: true
-
-  '@types/web-bluetooth@https://registry.npmmirror.com/@types/web-bluetooth/-/web-bluetooth-0.0.16.tgz': {}
+  '@types/web-bluetooth@0.0.16': {}
 
   '@vitejs/plugin-vue@https://registry.npmmirror.com/@vitejs/plugin-vue/-/plugin-vue-4.4.1.tgz(vite@https://registry.npmmirror.com/vite/-/vite-4.5.0.tgz(@types/node@https://registry.npmmirror.com/@types/node/-/node-18.18.9.tgz)(sass@https://registry.npmmirror.com/sass/-/sass-1.69.5.tgz)(terser@5.24.0))(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
     dependencies:
@@ -2225,34 +2144,12 @@ snapshots:
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
-    optional: true
 
-  '@vueuse/core@https://registry.npmmirror.com/@vueuse/core/-/core-9.13.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
-    dependencies:
-      '@types/web-bluetooth': https://registry.npmmirror.com/@types/web-bluetooth/-/web-bluetooth-0.0.16.tgz
-      '@vueuse/metadata': https://registry.npmmirror.com/@vueuse/metadata/-/metadata-9.13.0.tgz
-      '@vueuse/shared': https://registry.npmmirror.com/@vueuse/shared/-/shared-9.13.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
-      vue-demi: https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.6.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
-    transitivePeerDependencies:
-      - '@vue/composition-api'
-      - vue
-
-  '@vueuse/metadata@9.13.0':
-    optional: true
-
-  '@vueuse/metadata@https://registry.npmmirror.com/@vueuse/metadata/-/metadata-9.13.0.tgz': {}
+  '@vueuse/metadata@9.13.0': {}
 
   '@vueuse/shared@9.13.0(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
     dependencies:
       vue-demi: 0.14.6(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
-    transitivePeerDependencies:
-      - '@vue/composition-api'
-      - vue
-    optional: true
-
-  '@vueuse/shared@https://registry.npmmirror.com/@vueuse/shared/-/shared-9.13.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))':
-    dependencies:
-      vue-demi: https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.6.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
     transitivePeerDependencies:
       - '@vue/composition-api'
       - vue
@@ -2373,7 +2270,7 @@ snapshots:
       normalize-path: https://registry.npmmirror.com/normalize-path/-/normalize-path-3.0.0.tgz
       picomatch: https://registry.npmmirror.com/picomatch/-/picomatch-2.3.1.tgz
 
-  async-validator@https://registry.npmmirror.com/async-validator/-/async-validator-4.2.5.tgz: {}
+  async-validator@4.2.5: {}
 
   asynckit@https://registry.npmmirror.com/asynckit/-/asynckit-0.4.0.tgz: {}
 
@@ -2430,7 +2327,7 @@ snapshots:
 
   codemirror@6.0.1(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz):
     dependencies:
-      '@codemirror/autocomplete': 6.11.0(@codemirror/language@6.9.2)(@codemirror/state@6.3.1)(@codemirror/view@6.22.0)(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz)
+      '@codemirror/autocomplete': 6.11.0(@codemirror/language@https://registry.npmmirror.com/@codemirror/language/-/language-6.9.2.tgz)(@codemirror/state@https://registry.npmmirror.com/@codemirror/state/-/state-6.3.1.tgz)(@codemirror/view@https://registry.npmmirror.com/@codemirror/view/-/view-6.22.0.tgz)(@lezer/common@https://registry.npmmirror.com/@lezer/common/-/common-1.1.1.tgz)
       '@codemirror/commands': 6.3.0
       '@codemirror/language': 6.9.2
       '@codemirror/lint': 6.4.2
@@ -2479,13 +2376,15 @@ snapshots:
 
   csstype@3.1.2: {}
 
-  dayjs@https://registry.npmmirror.com/dayjs/-/dayjs-1.11.10.tgz: {}
+  dayjs@1.11.19: {}
 
   de-indent@https://registry.npmmirror.com/de-indent/-/de-indent-1.0.2.tgz: {}
 
   debug@https://registry.npmmirror.com/debug/-/debug-4.3.4.tgz:
     dependencies:
       ms: https://registry.npmmirror.com/ms/-/ms-2.1.2.tgz
+
+  deepmerge@4.3.1: {}
 
   delayed-stream@https://registry.npmmirror.com/delayed-stream/-/delayed-stream-1.0.0.tgz: {}
 
@@ -2507,23 +2406,22 @@ snapshots:
 
   electron-to-chromium@1.4.581: {}
 
-  element-plus@https://registry.npmmirror.com/element-plus/-/element-plus-2.4.2.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
+  element-plus@2.11.7(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
     dependencies:
-      '@ctrl/tinycolor': https://registry.npmmirror.com/@ctrl/tinycolor/-/tinycolor-3.6.1.tgz
-      '@element-plus/icons-vue': https://registry.npmmirror.com/@element-plus/icons-vue/-/icons-vue-2.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
-      '@floating-ui/dom': https://registry.npmmirror.com/@floating-ui/dom/-/dom-1.5.3.tgz
+      '@ctrl/tinycolor': 3.6.1
+      '@element-plus/icons-vue': 2.3.2(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
+      '@floating-ui/dom': 1.5.3
       '@popperjs/core': '@sxzz/popperjs-es@2.11.7'
-      '@types/lodash': https://registry.npmmirror.com/@types/lodash/-/lodash-4.14.201.tgz
-      '@types/lodash-es': https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz
-      '@vueuse/core': https://registry.npmmirror.com/@vueuse/core/-/core-9.13.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
-      async-validator: https://registry.npmmirror.com/async-validator/-/async-validator-4.2.5.tgz
-      dayjs: https://registry.npmmirror.com/dayjs/-/dayjs-1.11.10.tgz
-      escape-html: https://registry.npmmirror.com/escape-html/-/escape-html-1.0.3.tgz
-      lodash: https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz
-      lodash-es: https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz
-      lodash-unified: https://registry.npmmirror.com/lodash-unified/-/lodash-unified-1.0.3.tgz(@types/lodash-es@https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz)(lodash-es@https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz)(lodash@https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz)
-      memoize-one: https://registry.npmmirror.com/memoize-one/-/memoize-one-6.0.0.tgz
-      normalize-wheel-es: https://registry.npmmirror.com/normalize-wheel-es/-/normalize-wheel-es-1.2.0.tgz
+      '@types/lodash': 4.17.20
+      '@types/lodash-es': 4.17.12
+      '@vueuse/core': 9.13.0(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
+      async-validator: 4.2.5
+      dayjs: 1.11.19
+      lodash: 4.17.21
+      lodash-es: 4.17.21
+      lodash-unified: 1.0.3(@types/lodash-es@4.17.12)(lodash-es@4.17.21)(lodash@4.17.21)
+      memoize-one: 6.0.0
+      normalize-wheel-es: 1.2.0
       vue: 3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)
     transitivePeerDependencies:
       - '@vue/composition-api'
@@ -2565,8 +2463,6 @@ snapshots:
       '@esbuild/win32-x64': 0.18.20
 
   escalade@3.1.1: {}
-
-  escape-html@https://registry.npmmirror.com/escape-html/-/escape-html-1.0.3.tgz: {}
 
   escape-string-regexp@https://registry.npmmirror.com/escape-string-regexp/-/escape-string-regexp-5.0.0.tgz: {}
 
@@ -2726,15 +2622,15 @@ snapshots:
       mlly: https://registry.npmmirror.com/mlly/-/mlly-1.4.2.tgz
       pkg-types: https://registry.npmmirror.com/pkg-types/-/pkg-types-1.0.3.tgz
 
-  lodash-es@https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz: {}
+  lodash-es@4.17.21: {}
 
-  lodash-unified@https://registry.npmmirror.com/lodash-unified/-/lodash-unified-1.0.3.tgz(@types/lodash-es@https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz)(lodash-es@https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz)(lodash@https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz):
+  lodash-unified@1.0.3(@types/lodash-es@4.17.12)(lodash-es@4.17.21)(lodash@4.17.21):
     dependencies:
-      '@types/lodash-es': https://registry.npmmirror.com/@types/lodash-es/-/lodash-es-4.17.11.tgz
-      lodash: https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz
-      lodash-es: https://registry.npmmirror.com/lodash-es/-/lodash-es-4.17.21.tgz
+      '@types/lodash-es': 4.17.12
+      lodash: 4.17.21
+      lodash-es: 4.17.21
 
-  lodash@https://registry.npmmirror.com/lodash/-/lodash-4.17.21.tgz: {}
+  lodash@4.17.21: {}
 
   lru-cache@https://registry.npmmirror.com/lru-cache/-/lru-cache-10.0.2.tgz:
     dependencies:
@@ -2758,7 +2654,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': https://registry.npmmirror.com/@jridgewell/sourcemap-codec/-/sourcemap-codec-1.4.15.tgz
 
-  memoize-one@https://registry.npmmirror.com/memoize-one/-/memoize-one-6.0.0.tgz: {}
+  memoize-one@6.0.0: {}
 
   merge-stream@2.0.0: {}
 
@@ -2824,9 +2720,7 @@ snapshots:
 
   normalize-path@https://registry.npmmirror.com/normalize-path/-/normalize-path-3.0.0.tgz: {}
 
-  normalize-wheel-es@https://registry.npmmirror.com/normalize-wheel-es/-/normalize-wheel-es-1.2.0.tgz: {}
-
-  npm@https://registry.npmmirror.com/npm/-/npm-9.9.1.tgz: {}
+  normalize-wheel-es@1.2.0: {}
 
   nprogress@https://registry.npmmirror.com/nprogress/-/nprogress-0.2.0.tgz: {}
 
@@ -2874,6 +2768,8 @@ snapshots:
   proxy-from-env@https://registry.npmmirror.com/proxy-from-env/-/proxy-from-env-1.1.0.tgz: {}
 
   punycode@2.3.1: {}
+
+  qiniu-js@4.0.0-beta.6: {}
 
   qrcode.vue@3.4.1(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
     dependencies:
@@ -2955,6 +2851,8 @@ snapshots:
       shebang-regex: https://registry.npmmirror.com/shebang-regex/-/shebang-regex-3.0.0.tgz
 
   shebang-regex@https://registry.npmmirror.com/shebang-regex/-/shebang-regex-3.0.0.tgz: {}
+
+  shvl@2.0.3: {}
 
   signal-exit@https://registry.npmmirror.com/signal-exit/-/signal-exit-4.1.0.tgz: {}
 
@@ -3136,11 +3034,6 @@ snapshots:
   vue-demi@0.14.6(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
     dependencies:
       vue: 3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)
-    optional: true
-
-  vue-demi@https://registry.npmmirror.com/vue-demi/-/vue-demi-0.14.6.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
-    dependencies:
-      vue: 3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)
 
   vue-router@https://registry.npmmirror.com/vue-router/-/vue-router-4.2.5.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
     dependencies:
@@ -3173,6 +3066,12 @@ snapshots:
       '@vue/shared': 3.3.8
     optionalDependencies:
       typescript: https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz
+
+  vuex-persistedstate@4.1.0(vuex@https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))):
+    dependencies:
+      deepmerge: 4.3.1
+      shvl: 2.0.3
+      vuex: https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz))
 
   vuex@https://registry.npmmirror.com/vuex/-/vuex-4.1.0.tgz(vue@3.3.8(typescript@https://registry.npmmirror.com/typescript/-/typescript-4.9.5.tgz)):
     dependencies:
